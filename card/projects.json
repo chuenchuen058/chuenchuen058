@@ -6,13 +6,13 @@
       "colour": "#8957e5",
       "motif": "wave",
       "lines": [
-        "Local voice assistant on Llama 3.1 8B.",
-        "Tool routing, nightly eval, wake word."
+        "Local assistant, Orchestra and Atrium:",
+        "AI agents sharing one Obsidian vault."
       ],
       "tags": [
         "Python",
         "Ollama",
-        "Vosk"
+        "Obsidian"
       ],
       "status": "Active"
     },
