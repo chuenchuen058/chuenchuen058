@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="MMIA: CT, MRI and MRA scans to one 3D liver model for surgical planning.">
+<style>
+  @keyframes pulse  { from { transform: scaleY(.35); } to { transform: scaleY(1); } }
+  @keyframes breathe { from { transform: scale(.74); } to { transform: scale(1.06); } }
+  @keyframes glow   { from { opacity: .35; } to { opacity: 1; } }
+  @keyframes halo   { 0% { transform: scale(.9); opacity: .8; } 100% { transform: scale(1.9); opacity: 0; } }
+  @keyframes spin   { to { transform: rotate(360deg); } }
+  @keyframes show   { 0% { opacity: 0; } 4% { opacity: 1; } 30% { opacity: 1; } 34% { opacity: 0; } 100% { opacity: 0; } }
+  @keyframes blink  { 50% { opacity: 0; } }
+  @keyframes wiggle { from { transform: rotate(-9deg) translateY(-1px); } to { transform: rotate(9deg) translateY(1px); } }
+  @keyframes flow   { to { stroke-dashoffset: -30; } }
+  @keyframes horn   { from { transform: rotate(-55deg); } to { transform: rotate(55deg); } }
+  @keyframes way    { 0%, 100% { opacity: .25; } 8% { opacity: 1; } 25% { opacity: .25; } }
+  @keyframes cone   { from { opacity: .08; } to { opacity: .3; } }
+  @keyframes scroll { to { transform: translateX(-117px); } }
+  @keyframes sweep  { from { transform: translateX(-160px); } to { transform: translateX(580px); } }
+  @keyframes run    { to { stroke-dashoffset: -1000; } }
+  @keyframes scanline { from { transform: translateY(0); } to { transform: translateY(84px); } }
+  @keyframes draw   { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  @keyframes enter  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @keyframes rise   { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+  .body { animation: rise .6s ease-out both; }
+  /* Reduced motion stops everything except Denisse's orb (.orb): its breath and its targeting
+     ring turning once every 6s, both in place with no travel. Windows reports reduce whenever "Animation effects" is off, and
+     with a plain * the orb never moved at all on Chuen's own PC (2026-10-21). */
+  @media (prefers-reduced-motion: reduce) { *:not(.orb) { animation: none !important; } }
+</style>
+<g style="opacity:0;animation:enter .7s ease-out 0.00s forwards">
+<defs><clipPath id="card"><rect x=".5" y=".5" width="419" height="199" rx="10"/></clipPath><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#30363d"/></pattern><linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#3fb950" stop-opacity="0"/><stop offset=".5" stop-color="#3fb950" stop-opacity=".09"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="419" height="199" rx="10" fill="#0d1117"/>
+<g clip-path="url(#card)"><rect width="420" height="200" fill="url(#dots)" opacity=".55"/><rect width="140" height="200" fill="url(#scan)" style="animation:sweep 7s linear infinite"/></g>
+<rect x=".5" y=".5" width="419" height="199" rx="10" fill="none" stroke="#30363d"/>
+<rect x=".5" y=".5" width="419" height="199" rx="10" fill="none" stroke="#3fb950" stroke-width="1.5" pathLength="1000" stroke-dasharray="80 920" style="animation:run 8s linear infinite"/>
+<rect x=".5" y="18" width="3" height="164" rx="1.5" fill="#3fb950"/>
+<clipPath id="liver"><path d="M288 66 C286 36 320 24 358 28 C388 31 404 44 396 60 C384 80 350 100 320 106 C302 109 290 92 288 66 Z"/></clipPath><g clip-path="url(#liver)"><line x1="280" y1="26" x2="405" y2="26" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.00s forwards"/><line x1="280" y1="33" x2="405" y2="33" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.15s forwards"/><line x1="280" y1="40" x2="405" y2="40" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.30s forwards"/><line x1="280" y1="47" x2="405" y2="47" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.45s forwards"/><line x1="280" y1="54" x2="405" y2="54" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.60s forwards"/><line x1="280" y1="61" x2="405" y2="61" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.75s forwards"/><line x1="280" y1="68" x2="405" y2="68" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 0.90s forwards"/><line x1="280" y1="75" x2="405" y2="75" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 1.05s forwards"/><line x1="280" y1="82" x2="405" y2="82" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 1.20s forwards"/><line x1="280" y1="89" x2="405" y2="89" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 1.35s forwards"/><line x1="280" y1="96" x2="405" y2="96" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 1.50s forwards"/><line x1="280" y1="103" x2="405" y2="103" stroke="#3fb950" stroke-opacity=".35" stroke-width="2" style="opacity:0;animation:rise .3s ease-out 1.65s forwards"/><rect x="280" y="22" width="125" height="3" fill="#3fb950" style="animation:scanline 2.8s ease-in-out infinite alternate"/></g><path d="M288 66 C286 36 320 24 358 28 C388 31 404 44 396 60 C384 80 350 100 320 106 C302 109 290 92 288 66 Z" fill="none" stroke="#3fb950" stroke-width="2" pathLength="100" stroke-dasharray="100" style="animation:draw 3s ease-out infinite alternate"/><circle cx="354" cy="58" r="7" fill="#3fb950" fill-opacity=".85" style="transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite alternate"/><path d="M326 84 Q340 64 348 61" fill="none" stroke="#8b949e" stroke-width="1.6"/><rect x="282" y="112" width="121" height="14" rx="4" fill="#161b22" stroke="#30363d"/><text x="342" y="122" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="8.5" fill="#8b949e">CT · MRI · MRA → 3D</text>
+<g class="body">
+<text x="26" y="50" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#e6edf3">MMIA</text>
+<text x="26" y="80" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">CT, MRI and MRA scans to one 3D</text>
+<text x="26" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">liver model for surgical planning.</text>
+<rect x="26" y="148" width="58" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="55" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3">Python</text>
+<rect x="92.02" y="148" width="118" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="151" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3">AI segmentation</text>
+<rect x="218.07" y="148" width="38" height="24" rx="12" fill="#161b22" stroke="#30363d"/><text x="237" y="164" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#e6edf3">FEM</text>
+<rect x="306" y="148" width="90" height="24" rx="12" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-opacity=".55"/><circle cx="319" cy="160" r="3.5" fill="#3fb950" style="animation:blink 1.6s steps(1) infinite"/><text x="328" y="164" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" fill="#3fb950">Prototype</text>
+</g></g></svg>

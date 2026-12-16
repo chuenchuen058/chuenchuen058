@@ -1,0 +1,463 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="947" height="217" viewBox="0 0 947 217" role="img" aria-label="Xi Chuen Lim: Biomedical Engineering · King's College London. First Class, Year 1. MMIA: CT/MRI scans to a 3D liver model. Robotics · PCB design · AI agents">
+<style>@keyframes bg{from{opacity:0}to{opacity:1}}@keyframes lit{0%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.18)}100%{opacity:1;transform:scale(1)}}@keyframes shimmer{0%,88%,100%{fill:#216e39}94%{fill:#30a14e}}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.c{transform-box:fill-box;transform-origin:center}@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}</style>
+<rect width="947" height="217" rx="10" fill="#ffffff"/>
+<rect x="20" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="20" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="20" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="20" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="20" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="20" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="20" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect x="34" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="34" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.28s forwards"/>
+<rect x="34" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect x="34" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.33s forwards"/>
+<rect x="34" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.02s forwards"/>
+<rect x="34" y="90" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="34" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="48" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="48" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="48" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="48" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="48" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="48" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect x="48" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect class="c" x="62" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.500s forwards,shimmer 5s ease-in-out 3.75s infinite"/>
+<rect class="c" x="62" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.508s forwards,shimmer 5s ease-in-out 3.75s infinite"/>
+<rect x="62" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="62" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="62" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect class="c" x="62" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.539s forwards,shimmer 5s ease-in-out 3.75s infinite"/>
+<rect class="c" x="62" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.547s forwards,shimmer 5s ease-in-out 3.75s infinite"/>
+<rect x="76" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="76" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect class="c" x="76" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.571s forwards,shimmer 5s ease-in-out 3.80s infinite"/>
+<rect x="76" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect class="c" x="76" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.586s forwards,shimmer 5s ease-in-out 3.80s infinite"/>
+<rect x="76" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="76" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="90" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="90" y="34" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="90" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.02s forwards"/>
+<rect class="c" x="90" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.634s forwards,shimmer 5s ease-in-out 3.85s infinite"/>
+<rect x="90" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="90" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="90" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.28s forwards"/>
+<rect x="104" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="104" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect class="c" x="104" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.681s forwards,shimmer 5s ease-in-out 3.91s infinite"/>
+<rect x="104" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect class="c" x="104" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.696s forwards,shimmer 5s ease-in-out 3.91s infinite"/>
+<rect x="104" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="104" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect class="c" x="118" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.720s forwards,shimmer 5s ease-in-out 3.97s infinite"/>
+<rect class="c" x="118" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.728s forwards,shimmer 5s ease-in-out 3.97s infinite"/>
+<rect x="118" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="118" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.42s forwards"/>
+<rect x="118" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect class="c" x="118" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.759s forwards,shimmer 5s ease-in-out 3.97s infinite"/>
+<rect class="c" x="118" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.767s forwards,shimmer 5s ease-in-out 3.97s infinite"/>
+<rect x="132" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect x="132" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.50s forwards"/>
+<rect x="132" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.38s forwards"/>
+<rect x="132" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect x="132" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect x="132" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="132" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.32s forwards"/>
+<rect class="c" x="146" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.830s forwards,shimmer 5s ease-in-out 4.08s infinite"/>
+<rect x="146" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.03s forwards"/>
+<rect x="146" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="146" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="146" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="146" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect class="c" x="146" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.877s forwards,shimmer 5s ease-in-out 4.08s infinite"/>
+<rect class="c" x="160" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.885s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.893s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.901s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.909s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.916s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.924s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="160" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.932s forwards,shimmer 5s ease-in-out 4.13s infinite"/>
+<rect class="c" x="174" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.940s forwards,shimmer 5s ease-in-out 4.19s infinite"/>
+<rect x="174" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect x="174" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="174" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="174" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.32s forwards"/>
+<rect x="174" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.02s forwards"/>
+<rect class="c" x="174" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 0.987s forwards,shimmer 5s ease-in-out 4.19s infinite"/>
+<rect x="188" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect x="188" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.12s forwards"/>
+<rect x="188" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="188" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="188" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="188" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="188" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="202" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="202" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect x="202" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.42s forwards"/>
+<rect x="202" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="202" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.44s forwards"/>
+<rect x="202" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="202" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="216" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="216" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="216" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="216" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="216" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.08s forwards"/>
+<rect x="216" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="216" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.50s forwards"/>
+<rect x="230" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect class="c" x="230" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.168s forwards,shimmer 5s ease-in-out 4.41s infinite"/>
+<rect class="c" x="230" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.176s forwards,shimmer 5s ease-in-out 4.41s infinite"/>
+<rect class="c" x="230" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.184s forwards,shimmer 5s ease-in-out 4.41s infinite"/>
+<rect class="c" x="230" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.191s forwards,shimmer 5s ease-in-out 4.41s infinite"/>
+<rect class="c" x="230" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.199s forwards,shimmer 5s ease-in-out 4.41s infinite"/>
+<rect x="230" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect class="c" x="244" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.215s forwards,shimmer 5s ease-in-out 4.46s infinite"/>
+<rect x="244" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="244" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.07s forwards"/>
+<rect x="244" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="244" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect x="244" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect class="c" x="244" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.262s forwards,shimmer 5s ease-in-out 4.46s infinite"/>
+<rect class="c" x="258" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.270s forwards,shimmer 5s ease-in-out 4.52s infinite"/>
+<rect x="258" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="258" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="258" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="258" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.07s forwards"/>
+<rect x="258" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect class="c" x="258" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.317s forwards,shimmer 5s ease-in-out 4.52s infinite"/>
+<rect class="c" x="272" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.325s forwards,shimmer 5s ease-in-out 4.57s infinite"/>
+<rect x="272" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="272" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="272" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="272" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="272" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.01s forwards"/>
+<rect class="c" x="272" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.372s forwards,shimmer 5s ease-in-out 4.57s infinite"/>
+<rect x="286" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect class="c" x="286" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.388s forwards,shimmer 5s ease-in-out 4.62s infinite"/>
+<rect x="286" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect x="286" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="286" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect class="c" x="286" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.419s forwards,shimmer 5s ease-in-out 4.62s infinite"/>
+<rect x="286" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="300" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="300" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect x="300" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect x="300" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="300" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect x="300" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="300" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect class="c" x="314" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.490s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.498s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.506s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.514s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.521s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.529s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect class="c" x="314" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.537s forwards,shimmer 5s ease-in-out 4.74s infinite"/>
+<rect x="328" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.50s forwards"/>
+<rect x="328" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="328" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect class="c" x="328" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.569s forwards,shimmer 5s ease-in-out 4.79s infinite"/>
+<rect x="328" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="328" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="328" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="342" y="20" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="342" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="342" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect class="c" x="342" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.624s forwards,shimmer 5s ease-in-out 4.85s infinite"/>
+<rect x="342" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="342" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.38s forwards"/>
+<rect x="342" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="356" y="20" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="356" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="356" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.19s forwards"/>
+<rect class="c" x="356" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.679s forwards,shimmer 5s ease-in-out 4.90s infinite"/>
+<rect x="356" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="356" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect x="356" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect class="c" x="370" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.710s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.718s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.726s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.734s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.741s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.749s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect class="c" x="370" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.757s forwards,shimmer 5s ease-in-out 4.96s infinite"/>
+<rect x="384" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="384" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="384" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.33s forwards"/>
+<rect x="384" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="384" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="384" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="384" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect class="c" x="398" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.820s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect class="c" x="398" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.828s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect class="c" x="398" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.836s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect class="c" x="398" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.844s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect class="c" x="398" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.851s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect class="c" x="398" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.859s forwards,shimmer 5s ease-in-out 5.07s infinite"/>
+<rect x="398" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="412" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="412" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.00s forwards"/>
+<rect x="412" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="412" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="412" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="412" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.01s forwards"/>
+<rect class="c" x="412" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.922s forwards,shimmer 5s ease-in-out 5.12s infinite"/>
+<rect x="426" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="426" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="426" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="426" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.03s forwards"/>
+<rect x="426" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="426" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect class="c" x="426" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 1.977s forwards,shimmer 5s ease-in-out 5.17s infinite"/>
+<rect x="440" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.04s forwards"/>
+<rect x="440" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="440" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="440" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect x="440" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="440" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect class="c" x="440" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.032s forwards,shimmer 5s ease-in-out 5.23s infinite"/>
+<rect class="c" x="454" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.040s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect class="c" x="454" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.048s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect class="c" x="454" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.056s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect class="c" x="454" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.064s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect class="c" x="454" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.071s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect class="c" x="454" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.079s forwards,shimmer 5s ease-in-out 5.29s infinite"/>
+<rect x="454" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect x="468" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="468" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="468" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="468" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="468" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.33s forwards"/>
+<rect x="468" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="468" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect class="c" x="482" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.150s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.158s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.166s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.174s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.181s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.189s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="482" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.197s forwards,shimmer 5s ease-in-out 5.39s infinite"/>
+<rect class="c" x="496" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.205s forwards,shimmer 5s ease-in-out 5.45s infinite"/>
+<rect x="496" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="496" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.27s forwards"/>
+<rect class="c" x="496" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.229s forwards,shimmer 5s ease-in-out 5.45s infinite"/>
+<rect x="496" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="496" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.42s forwards"/>
+<rect class="c" x="496" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.252s forwards,shimmer 5s ease-in-out 5.45s infinite"/>
+<rect class="c" x="510" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.260s forwards,shimmer 5s ease-in-out 5.50s infinite"/>
+<rect x="510" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="510" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect class="c" x="510" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.284s forwards,shimmer 5s ease-in-out 5.50s infinite"/>
+<rect x="510" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="510" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect class="c" x="510" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.307s forwards,shimmer 5s ease-in-out 5.50s infinite"/>
+<rect class="c" x="524" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.315s forwards,shimmer 5s ease-in-out 5.56s infinite"/>
+<rect x="524" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="524" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect class="c" x="524" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.339s forwards,shimmer 5s ease-in-out 5.56s infinite"/>
+<rect x="524" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="524" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect class="c" x="524" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.362s forwards,shimmer 5s ease-in-out 5.56s infinite"/>
+<rect class="c" x="538" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.370s forwards,shimmer 5s ease-in-out 5.62s infinite"/>
+<rect x="538" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect x="538" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="538" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect x="538" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="538" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect class="c" x="538" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.417s forwards,shimmer 5s ease-in-out 5.62s infinite"/>
+<rect x="552" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.19s forwards"/>
+<rect x="552" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect x="552" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="552" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="552" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect x="552" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="552" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect class="c" x="566" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.480s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.488s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.496s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.504s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.511s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.519s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect class="c" x="566" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.527s forwards,shimmer 5s ease-in-out 5.72s infinite"/>
+<rect x="580" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.00s forwards"/>
+<rect class="c" x="580" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.543s forwards,shimmer 5s ease-in-out 5.78s infinite"/>
+<rect x="580" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="580" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect x="580" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.38s forwards"/>
+<rect x="580" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="580" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="594" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect x="594" y="34" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.03s forwards"/>
+<rect class="c" x="594" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.606s forwards,shimmer 5s ease-in-out 5.83s infinite"/>
+<rect x="594" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.30s forwards"/>
+<rect x="594" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="594" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.19s forwards"/>
+<rect x="594" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="608" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="608" y="34" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.25s forwards"/>
+<rect x="608" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect class="c" x="608" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.669s forwards,shimmer 5s ease-in-out 5.89s infinite"/>
+<rect x="608" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="608" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="608" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect class="c" x="622" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.700s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.708s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.716s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.724s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.731s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.739s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect class="c" x="622" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.747s forwards,shimmer 5s ease-in-out 5.95s infinite"/>
+<rect x="636" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="636" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.28s forwards"/>
+<rect x="636" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="636" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="636" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="636" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="636" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="650" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="650" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="650" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.30s forwards"/>
+<rect x="650" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="650" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.31s forwards"/>
+<rect x="650" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="650" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="664" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="664" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.30s forwards"/>
+<rect x="664" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.08s forwards"/>
+<rect x="664" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="664" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="664" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect x="664" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.14s forwards"/>
+<rect class="c" x="678" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.920s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.928s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.936s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.944s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.951s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.959s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect class="c" x="678" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 2.967s forwards,shimmer 5s ease-in-out 6.17s infinite"/>
+<rect x="692" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.32s forwards"/>
+<rect x="692" y="34" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="692" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.11s forwards"/>
+<rect x="692" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="692" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.43s forwards"/>
+<rect x="692" y="90" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect class="c" x="692" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.022s forwards,shimmer 5s ease-in-out 6.22s infinite"/>
+<rect x="706" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.38s forwards"/>
+<rect x="706" y="34" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="706" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.36s forwards"/>
+<rect x="706" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.50s forwards"/>
+<rect x="706" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.19s forwards"/>
+<rect x="706" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect class="c" x="706" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.077s forwards,shimmer 5s ease-in-out 6.28s infinite"/>
+<rect x="720" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.20s forwards"/>
+<rect x="720" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.32s forwards"/>
+<rect x="720" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="720" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="720" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.38s forwards"/>
+<rect x="720" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect class="c" x="720" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.132s forwards,shimmer 5s ease-in-out 6.33s infinite"/>
+<rect x="734" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="734" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect x="734" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.03s forwards"/>
+<rect x="734" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.34s forwards"/>
+<rect x="734" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect x="734" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect class="c" x="734" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.187s forwards,shimmer 5s ease-in-out 6.38s infinite"/>
+<rect x="748" y="20" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect x="748" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.16s forwards"/>
+<rect x="748" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="748" y="62" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.34s forwards"/>
+<rect x="748" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="748" y="90" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="748" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect class="c" x="762" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.250s forwards,shimmer 5s ease-in-out 6.50s infinite"/>
+<rect x="762" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.33s forwards"/>
+<rect x="762" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect x="762" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.29s forwards"/>
+<rect x="762" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.49s forwards"/>
+<rect x="762" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect class="c" x="762" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.297s forwards,shimmer 5s ease-in-out 6.50s infinite"/>
+<rect class="c" x="776" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.305s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.313s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.321s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.329s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.336s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.344s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="776" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.352s forwards,shimmer 5s ease-in-out 6.55s infinite"/>
+<rect class="c" x="790" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.360s forwards,shimmer 5s ease-in-out 6.61s infinite"/>
+<rect x="790" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="790" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="790" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.34s forwards"/>
+<rect x="790" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="790" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.28s forwards"/>
+<rect class="c" x="790" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.407s forwards,shimmer 5s ease-in-out 6.61s infinite"/>
+<rect x="804" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.46s forwards"/>
+<rect x="804" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.26s forwards"/>
+<rect x="804" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.40s forwards"/>
+<rect x="804" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.17s forwards"/>
+<rect x="804" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="804" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.39s forwards"/>
+<rect x="804" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect class="c" x="818" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.470s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.478s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.486s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.494s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.501s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.509s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect class="c" x="818" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.517s forwards,shimmer 5s ease-in-out 6.71s infinite"/>
+<rect x="832" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.07s forwards"/>
+<rect class="c" x="832" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.533s forwards,shimmer 5s ease-in-out 6.77s infinite"/>
+<rect x="832" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.39s forwards"/>
+<rect x="832" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.05s forwards"/>
+<rect x="832" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<rect x="832" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.07s forwards"/>
+<rect x="832" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.44s forwards"/>
+<rect x="846" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.44s forwards"/>
+<rect x="846" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.41s forwards"/>
+<rect class="c" x="846" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.596s forwards,shimmer 5s ease-in-out 6.83s infinite"/>
+<rect class="c" x="846" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.604s forwards,shimmer 5s ease-in-out 6.83s infinite"/>
+<rect x="846" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.06s forwards"/>
+<rect x="846" y="90" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.44s forwards"/>
+<rect x="846" y="104" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="860" y="20" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.21s forwards"/>
+<rect class="c" x="860" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.643s forwards,shimmer 5s ease-in-out 6.88s infinite"/>
+<rect x="860" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.09s forwards"/>
+<rect x="860" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.10s forwards"/>
+<rect x="860" y="76" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="860" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.15s forwards"/>
+<rect x="860" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect class="c" x="874" y="20" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.690s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="34" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.698s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="48" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.706s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="62" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.714s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="76" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.721s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="90" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.729s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect class="c" x="874" y="104" width="11" height="11" rx="2" fill="#216e39" style="opacity:0;animation:lit .35s ease-out 3.737s forwards,shimmer 5s ease-in-out 6.94s infinite"/>
+<rect x="888" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.23s forwards"/>
+<rect x="888" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.24s forwards"/>
+<rect x="888" y="48" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="888" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.35s forwards"/>
+<rect x="888" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.27s forwards"/>
+<rect x="888" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="888" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.27s forwards"/>
+<rect x="902" y="20" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.34s forwards"/>
+<rect x="902" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.37s forwards"/>
+<rect x="902" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.45s forwards"/>
+<rect x="902" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.01s forwards"/>
+<rect x="902" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="902" y="90" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.39s forwards"/>
+<rect x="902" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.22s forwards"/>
+<rect x="916" y="20" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.03s forwards"/>
+<rect x="916" y="34" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.08s forwards"/>
+<rect x="916" y="48" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.04s forwards"/>
+<rect x="916" y="62" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.47s forwards"/>
+<rect x="916" y="76" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.48s forwards"/>
+<rect x="916" y="90" width="11" height="11" rx="2" fill="#9be9a8" style="opacity:0;animation:bg 0.6s ease-out 0.13s forwards"/>
+<rect x="916" y="104" width="11" height="11" rx="2" fill="#ebedf0" style="opacity:0;animation:bg 0.6s ease-out 0.18s forwards"/>
+<text x="20" y="149" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#1f2328" style="opacity:0;animation:rise .5s ease-out 4.04s forwards">Biomedical Engineering · King's College London</text>
+<g style="opacity:0;animation:rise .5s ease-out 4.39s forwards"><rect x="20" y="171" width="149" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="32" cy="183" r="3.5" fill="#30a14e"/><text x="41" y="187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#1f2328">First Class, Year 1</text></g>
+<g style="opacity:0;animation:rise .5s ease-out 4.75s forwards"><rect x="177" y="171" width="267" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="189" cy="183" r="3.5" fill="#30a14e"/><text x="198" y="187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#1f2328">MMIA: CT/MRI scans to a 3D liver model</text></g>
+<g style="opacity:0;animation:rise .5s ease-out 5.09s forwards"><rect x="452" y="171" width="236" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de"/><circle cx="464" cy="183" r="3.5" fill="#30a14e"/><text x="473" y="187" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#1f2328">Robotics · PCB design · AI agents</text></g>
+</svg>
