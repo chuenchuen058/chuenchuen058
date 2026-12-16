@@ -1,5 +1,23 @@
 {
+  "_note": "Project cards on the profile README. build_in_step_s: each card enters this many seconds after the one before it.",
+  "build_in_step_s": 0.45,
   "projects": [
+    {
+      "id": "mmia",
+      "name": "MMIA",
+      "colour": "#3fb950",
+      "motif": "scan",
+      "lines": [
+        "CT, MRI and MRA scans to one 3D",
+        "liver model for surgical planning."
+      ],
+      "tags": [
+        "Python",
+        "AI segmentation",
+        "FEM"
+      ],
+      "status": "Prototype"
+    },
     {
       "id": "denisse",
       "name": "Denisse",
@@ -22,8 +40,8 @@
       "colour": "#d29922",
       "motif": "tail",
       "lines": [
-        "Wearable tail for balance assistance,",
-        "built from square seahorse vertebrae."
+        "Cable-driven wearable tail, built",
+        "from square seahorse vertebrae."
       ],
       "tags": [
         "Fusion 360",

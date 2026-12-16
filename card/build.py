@@ -165,7 +165,33 @@ def motif_band(c: str, ox: float, oy: float, t: dict) -> str:
     return "".join(out)
 
 
-MOTIFS = {"wave": motif_wave, "tail": motif_tail, "robot": motif_robot, "band": motif_band}
+def motif_scan(c: str, ox: float, oy: float, t: dict) -> str:
+    """MMIA: scan slices stack up into a liver; a scan line sweeps down the
+    stack, the 3D outline draws itself, and a tumour inside it pulses."""
+    liver = (f"M{ox + 8} {oy + 52} C{ox + 6} {oy + 22} {ox + 40} {oy + 10} {ox + 78} {oy + 14} "
+             f"C{ox + 108} {oy + 17} {ox + 124} {oy + 30} {ox + 116} {oy + 46} "
+             f"C{ox + 104} {oy + 66} {ox + 70} {oy + 86} {ox + 40} {oy + 92} "
+             f"C{ox + 22} {oy + 95} {ox + 10} {oy + 78} {ox + 8} {oy + 52} Z")
+    out = [f'<clipPath id="liver"><path d="{liver}"/></clipPath>']
+    out.append(f'<g clip-path="url(#liver)">')
+    for i in range(12):
+        y = oy + 12 + i * 7
+        out.append(f'<line x1="{ox}" y1="{y}" x2="{ox + 125}" y2="{y}" stroke="{c}" stroke-opacity=".35" stroke-width="2" '
+                   f'style="opacity:0;animation:rise .3s ease-out {0.15 * i:.2f}s forwards"/>')
+    out.append(f'<rect x="{ox}" y="{oy + 8}" width="125" height="3" fill="{c}" style="animation:scanline 2.8s ease-in-out infinite alternate"/>')
+    out.append("</g>")
+    out.append(f'<path d="{liver}" fill="none" stroke="{c}" stroke-width="2" pathLength="100" stroke-dasharray="100" '
+               f'style="animation:draw 3s ease-out infinite alternate"/>')
+    tx, ty = ox + 74, oy + 44
+    out.append(f'<circle cx="{tx}" cy="{ty}" r="7" fill="{c}" fill-opacity=".85" '
+               f'style="transform-box:fill-box;transform-origin:center;animation:pulse 1.2s ease-in-out infinite alternate"/>')
+    out.append(f'<path d="M{ox + 46} {oy + 70} Q{ox + 60} {oy + 50} {tx - 6} {ty + 3}" fill="none" stroke="{t["muted"]}" stroke-width="1.6"/>')
+    out.append(f'<rect x="{ox + 2}" y="{oy + 98}" width="121" height="14" rx="4" fill="{t["chip"]}" stroke="{t["border"]}"/>'
+               f'<text x="{ox + 62}" y="{oy + 108}" text-anchor="middle" font-family="{MONO}" font-size="8.5" fill="{t["muted"]}">CT \u00b7 MRI \u00b7 MRA \u2192 3D</text>')
+    return "".join(out)
+
+
+MOTIFS = {"scan": motif_scan, "wave": motif_wave, "tail": motif_tail, "robot": motif_robot, "band": motif_band}
 
 STYLE = """<style>
   @keyframes pulse  { from { transform: scaleY(.35); } to { transform: scaleY(1); } }
@@ -183,6 +209,9 @@ STYLE = """<style>
   @keyframes scroll { to { transform: translateX(-117px); } }
   @keyframes sweep  { from { transform: translateX(-160px); } to { transform: translateX(580px); } }
   @keyframes run    { to { stroke-dashoffset: -1000; } }
+  @keyframes scanline { from { transform: translateY(0); } to { transform: translateY(84px); } }
+  @keyframes draw   { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+  @keyframes enter  { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
   @keyframes rise   { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
   .body { animation: rise .6s ease-out both; }
   /* Reduced motion stops everything except Denisse's orb (.orb): its breath and its targeting
@@ -192,11 +221,12 @@ STYLE = """<style>
 </style>"""
 
 
-def render(p: dict, theme: str) -> str:
+def render(p: dict, theme: str, delay: float = 0.0) -> str:
     t = THEMES[theme]
     c = p["colour"]
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-           f'role="img" aria-label="{escape(p["name"])}: {escape(" ".join(p["lines"]))}">', STYLE]
+           f'role="img" aria-label="{escape(p["name"])}: {escape(" ".join(p["lines"]))}">', STYLE,
+           f'<g style="opacity:0;animation:enter .7s ease-out {delay:.2f}s forwards">']
     out.append(f'<defs><clipPath id="card"><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="10"/></clipPath>'
                f'<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">'
                f'<circle cx="1.5" cy="1.5" r="1" fill="{t["border"]}"/></pattern>'
@@ -239,7 +269,7 @@ def render(p: dict, theme: str) -> str:
                f'<circle cx="{sx + 13:.0f}" cy="160" r="3.5" fill="{c}" style="animation:blink 1.6s steps(1) infinite"/>'
                f'<text x="{sx + 22:.0f}" y="164" font-family="{FONT}" font-size="11.5" font-weight="600" '
                f'fill="{c}">{escape(s)}</text>')
-    out.append("</g></svg>")
+    out.append("</g></g></svg>")
     return "\n".join(out)
 
 
@@ -248,17 +278,19 @@ def main() -> int:
     ap.add_argument("--out", default="dist")
     args = ap.parse_args()
 
-    projects = json.loads((HERE / "projects.json").read_text(encoding="utf-8"))["projects"]
+    data = json.loads((HERE / "projects.json").read_text(encoding="utf-8"))
+    projects = data["projects"]
+    step = float(data.get("build_in_step_s", 0))
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
-    for p in projects:
+    for i, p in enumerate(projects):
         if p["motif"] not in MOTIFS:
             raise SystemExit(f"{p['id']}: unknown motif '{p['motif']}' (choose from {', '.join(MOTIFS)})")
         for line in p["lines"]:
             if len(line) > 38:
                 print(f"warning: {p['id']}: '{line}' may run under the drawing")
         for theme in THEMES:
-            (out / f"{p['id']}-{theme}.svg").write_text(render(p, theme), encoding="utf-8")
+            (out / f"{p['id']}-{theme}.svg").write_text(render(p, theme, i * step), encoding="utf-8")
     print(f"wrote {len(projects) * len(THEMES)} cards to {out}/")
     return 0
 
